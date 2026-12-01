@@ -1,7 +1,7 @@
 <!-- ===================== HERO SECTION ===================== -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=FAF9F6&height=220&section=header&text=Shaik%20Mohammed%20Fayaz&fontSize=38&fontColor=000000&fontAlignY=40&desc=Java%20Full%20Stack%20Developer&descAlignY=60&descSize=18" width="100%" alt="Hero banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00008B&height=220&section=header&text=Shaik%20Mohammed%20Fayaz&fontSize=38&fontColor=FFFFFF&fontAlignY=40&desc=Java%20Full%20Stack%20Developer&descAlignY=60&descSize=18" width="100%" alt="Hero banner"/>
 </p>
 
 <h3 align="center">
@@ -12,7 +12,7 @@
   <em>Building scalable web applications and turning ideas into real projects.</em>
 </p>
 
-<!-- Typing Animation - Cyan for Light and Dark Themes -->
+<!-- Typing Animation -->
 
 <p align="center">
   <img
