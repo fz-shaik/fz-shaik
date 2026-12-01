@@ -3,7 +3,7 @@
 <!-- Pure White Wave Banner with Black Name -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=FFFFFF&height=220&section=header&text=Shaik%20Mohammed%20Fayaz&fontSize=38&fontColor=000000&fontAlignY=40&desc=Java%20Full%20Stack%20Developer&descAlignY=60&descSize=18&descColor=000000"
+    src="https://capsule-render.vercel.app/api?type=waving&color=FAF9F6&height=220&section=header&text=Shaik%20Mohammed%20Fayaz&fontSize=38&fontColor=000000&fontAlignY=40&desc=Java%20Full%20Stack%20Developer&descAlignY=60&descSize=18&descColor=000000"
     width="100%"
     alt="Pure white hero banner with black text"
   />
