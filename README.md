@@ -1,24 +1,39 @@
-<!-- ===================== HERO SECTION ===================== -->
+\<div align="center">
 
-<h1 align="center">Hi 👋, I'm Shaik Mohammed Fayaz</h1>
+\<table>
+\<tr>
+\<td align="center" width="100%">
 
-<h3 align="center">Java Full Stack Developer | Computer Science Engineering Student</h3>
+\<h1>👋 Hi, I'm Shaik Mohammed Fayaz\</h1>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Passionate+Software+Engineer;Building+Scalable+Web+Applications;Turning+Ideas+Into+Real+Projects" alt="Typing SVG" />
-</p>
+\<h3>Java Full Stack Developer | Computer Science Engineering Student\</h3>
 
-<p align="center">
-  <a href="https://fz-shaik.github.io/My_Portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-36BCF7?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="https://fz-shaik.github.io/Resume/mfshaik_resume.pdf">
-    <img src="https://img.shields.io/badge/Resume-View-00C853?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white" alt="Resume"/>
-  </a>
-  <a href="mailto:mfshaik03@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+\<p>
+Building scalable applications with Java, Spring Boot, React.js and modern web technologies.
+\</p>
+
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Java+Full+Stack+Developer;Backend+Development+Enthusiast;Building+Scalable+Web+Applications;Always+Learning+New+Technologies](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=600\&lines=Java+Full+Stack+Developer;Backend+Development+Enthusiast;Building+Scalable+Web+Applications;Always+Learning+New+Technologies)" alt="Typing SVG" />
+
+\<br/>
+
+\<a href="[https://fz-shaik.github.io/My_Portfolio/](https://fz-shaik.github.io/My_Portfolio/)">   \<img src="[https://img.shields.io/badge/🌐\_Portfolio-Visit-36BCF7?style=for-the-badge](https://img.shields.io/badge/🌐_Portfolio-Visit-36BCF7?style=for-the-badge)" alt="Portfolio"/> \</a> \<a href="[https://fz-shaik.github.io/Resume/mfshaik_resume.pdf](https://fz-shaik.github.io/Resume/mfshaik_resume.pdf)">   \<img src="[https://img.shields.io/badge/📄\_Resume-View-00C853?style=for-the-badge](https://img.shields.io/badge/📄_Resume-View-00C853?style=for-the-badge)" alt="Resume"/> \</a> \<a href="mailto\:mfshaik03\@gmail.com">   \<img src="[https://img.shields.io/badge/✉️\_Email-Contact-D14836?style=for-the-badge](https://img.shields.io/badge/✉️_Email-Contact-D14836?style=for-the-badge)" alt="Email"/> \</a>
+
+\<br/>\<br/>
+
+\<img src="[https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square\&logo=springboot\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)"/>
+\<img src="[https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)"/>
+
+\</td>
+\</tr>
+\</table>
+
+\</div>
+
+---
+
+
 
 ---
 
