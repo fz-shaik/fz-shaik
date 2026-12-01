@@ -48,14 +48,14 @@
 
 ## 👨‍💻 About Me & Career Goals
 
+I'm a driven Computer Science Engineering student pursuing a B.Tech at **Narasaraopeta Engineering College**, with strong foundations in Data Structures & Algorithms and Object-Oriented Programming.
+
 <img
   align="right"
   width="300"
   src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"
   alt="Animated developer coding on a laptop"
 />
-
-I'm a driven Computer Science Engineering student pursuing a B.Tech at **Narasaraopeta Engineering College**, with strong foundations in Data Structures & Algorithms and Object-Oriented Programming.
 
 - 💻 Proficient in Java, Spring Boot, React.js, MySQL and REST APIs.
 - 🚀 Interested in Full Stack Web Development and Backend Development.
@@ -81,18 +81,6 @@ Advanced Java · Data Structures & Algorithms · Spring Boot · JPA · Docker ·
 I enjoy building projects, making regular Git commits, and bringing my work to life by hosting it on GitHub Pages.
 
 ---
-### 📚 Currently Learning
-
-Advanced Java · Data Structures & Algorithms · Spring Boot · JPA · Docker · Kubernetes
-
-📍 Narasaraopet, India
-
-### ⚡ Fun Fact
-
-I enjoy building projects, making regular Git commits, and bringing my work to life by hosting it on GitHub Pages.
-
----
-
 <!-- ===================== TECH STACK ===================== -->
 
 ## 🛠️ Tech Stack
