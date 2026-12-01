@@ -1,11 +1,10 @@
 <!-- ===================== HERO SECTION ===================== -->
 
-<!-- Hero Banner: #FAF9F6 Background + Black Name -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=FAF9F6&height=220&section=header&text=Shaik%20Mohammed%20Fayaz&fontSize=38&fontColor=000000&fontAlignY=40&desc=Java%20Full%20Stack%20Developer&descAlignY=60&descSize=18&descColor=000000"
+    src="https://capsule-render.vercel.app/api?type=waving&color=FAF9F6&height=220&section=header&text=Shaik%20Mohammed%20Fayaz&fontSize=38&fontColor=000000&fontAlignY=40&desc=Java%20Full%20Stack%20Developer&descAlignY=60&descSize=18"
     width="100%"
-    alt="Hero banner with warm white background and black text"
+    alt="Hero banner"
   />
 </p>
 
@@ -17,7 +16,7 @@
   <em>Building scalable web applications and turning ideas into real projects.</em>
 </p>
 
-<!-- Continuous Typing Animation: Blue -->
+<!-- Continuous Typing Animation in Blue -->
 <p align="center">
   <img
     src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Passionate+Software+Engineer;Building+Scalable+Web+Applications;Turning+Ideas+Into+Real+Projects"
@@ -51,38 +50,34 @@
 
 <!-- Technology Badges -->
 <p align="center">
-  <img
-    src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"
-    alt="Java"
-  />
-  <img
-    src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"
-    alt="Spring Boot"
-  />
-  <img
-    src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"
-    alt="React"
-  />
-  <img
-    src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"
-    alt="MySQL"
-  />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
 </p>
 
----<!-- ===================== ABOUT ME & CAREER GOALS ===================== -->
+---
 
-<h2 align="left">👨‍💻 About Me</h2>
+<!-- ===================== ABOUT ME & CAREER GOALS ===================== -->
+
+<h2>👨‍💻 About Me & Career Goals</h2>
 
 <table>
   <tr>
-    <!-- LEFT SIDE: ABOUT ME + CAREER GOALS -->
     <td width="60%" valign="top">
 
       <p>
-        I'm a Computer Science Engineering student and Java Full Stack Developer
-        passionate about building scalable web applications and turning ideas
-        into real-world projects.
+        I'm a driven Computer Science Engineering student pursuing a B.Tech at
+        <strong>Narasaraopeta Engineering College</strong>, with strong foundations
+        in Data Structures & Algorithms and Object-Oriented Programming.
       </p>
+
+      <ul>
+        <li>💻 Proficient in Java, Spring Boot, React.js, MySQL and REST APIs.</li>
+        <li>🚀 Interested in Full Stack Web Development and Backend Development.</li>
+        <li>🧠 Passionate about solving technical challenges and building scalable software.</li>
+        <li>🌱 Constantly learning new technologies and improving my development skills.</li>
+      </ul>
 
       <h3>🎯 Career Goals</h3>
 
@@ -94,16 +89,26 @@
         <li>Continuously learn and grow through collaboration and experience.</li>
       </ul>
 
-      <h3>🌱 Currently Learning</h3>
+      <h3>📚 Currently Learning</h3>
 
       <p>
         Advanced Java · Data Structures & Algorithms · Spring Boot · JPA ·
         Docker · Kubernetes
       </p>
 
+      <p>
+        📍 Narasaraopet, India
+      </p>
+
+      <h3>⚡ Fun Fact</h3>
+
+      <p>
+        I enjoy building projects, making regular Git commits, and bringing
+        my work to life by hosting it on GitHub Pages.
+      </p>
+
     </td>
 
-    <!-- RIGHT SIDE: COMPUTER SCIENCE SKILL ICONS -->
     <td width="40%" align="center" valign="middle">
 
       <img
@@ -112,7 +117,7 @@
         alt="Java, Spring Boot, React and MySQL"
       />
 
-      <br><br>
+      <br/><br/>
 
       <img
         src="https://skillicons.dev/icons?i=html,css,js,git,github,docker"
@@ -120,7 +125,7 @@
         alt="HTML, CSS, JavaScript, Git, GitHub and Docker"
       />
 
-      <br><br>
+      <br/><br/>
 
       <img
         src="https://skillicons.dev/icons?i=idea,vscode"
@@ -134,11 +139,7 @@
 
 ---
 
-### ⚡ Fun Fact
-
-I enjoy building projects, making regular Git commits, and bringing my work to life by hosting it on GitHub Pages.
-
----
+<!-- ===================== TECH STACK ===================== -->
 
 ## 🛠️ Tech Stack
 
@@ -195,6 +196,8 @@ I enjoy building projects, making regular Git commits, and bringing my work to l
 
 ---
 
+<!-- ===================== PROJECTS ===================== -->
+
 ## 🚀 Featured Projects
 
 ### 🚗 Vahaan Bazaar – Online Vehicle Marketplace
@@ -202,6 +205,7 @@ I enjoy building projects, making regular Git commits, and bringing my work to l
 A full-stack online marketplace designed for buying and selling new and second-hand two-wheelers and four-wheelers. The platform provides vehicle listing, browsing, and management features, along with an online marketplace for automotive gadgets, kits, spare parts, and accessories.
 
 **Tech Stack:**
+
 React.js • JavaScript • Tailwind CSS • Spring Boot • RESTful APIs • MongoDB
 
 <p>
@@ -220,12 +224,14 @@ React.js • JavaScript • Tailwind CSS • Spring Boot • RESTful APIs • Mo
 A tourism application developed to promote Kondaveedu Fort in Palnadu district by showcasing its historical significance, tourist attractions, and visitor experiences.
 
 **Features:**
+
 - Explore historical attractions and exhibition information.
 - Discover viewpoints, gardens, and trekking experiences.
 - Learn about adventure activities and visitor attractions.
 - Find important locations around Kondaveedu Fort.
 
 **Tech Stack:**
+
 Flutter • Dart
 
 <p>
@@ -244,12 +250,14 @@ Flutter • Dart
 A modern and responsive personal portfolio website designed to showcase my skills, projects, experience, and journey as a Computer Science Engineering student.
 
 **Features:**
+
 - Modern and responsive user interface.
 - Smooth navigation and user-friendly experience.
 - Professional presentation of skills and projects.
 - Portfolio deployment using GitHub Pages.
 
 **Tech Stack:**
+
 HTML5 • CSS3 • JavaScript • TypeScript • React.js • Tailwind CSS • GitHub Actions
 
 <p>
@@ -262,6 +270,8 @@ HTML5 • CSS3 • JavaScript • TypeScript • React.js • Tailwind CSS • G
 </p>
 
 ---
+
+<!-- ===================== GITHUB STATISTICS ===================== -->
 
 ## 📊 GitHub Statistics
 
@@ -276,6 +286,8 @@ HTML5 • CSS3 • JavaScript • TypeScript • React.js • Tailwind CSS • G
 
 ---
 
+<!-- ===================== ACHIEVEMENTS ===================== -->
+
 ## 🏆 Achievements & Certifications
 
 - 🌐 **Web Development – Simplilearn SkillUp:** Completed foundational training in web technologies and responsive web development.
@@ -284,6 +296,8 @@ HTML5 • CSS3 • JavaScript • TypeScript • React.js • Tailwind CSS • G
 - 💻 **ByteXL – Buildathon / Hackathon:** Participated in a 2-day hands-on project-building hackathon, reached the final round, and developed the Vahaan Bazaar business and vehicle marketing website.
 
 ---
+
+<!-- ===================== CURRENTLY LEARNING ===================== -->
 
 ## 📚 Currently Learning
 
@@ -301,6 +315,8 @@ HTML5 • CSS3 • JavaScript • TypeScript • React.js • Tailwind CSS • G
 
 ---
 
+<!-- ===================== COLLABORATION ===================== -->
+
 ## 🤝 Open to Collaborate On
 
 - Open-source projects
@@ -312,18 +328,23 @@ HTML5 • CSS3 • JavaScript • TypeScript • React.js • Tailwind CSS • G
 
 ---
 
+<!-- ===================== CONTACT ===================== -->
+
 ## 📫 Connect With Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/shaik-mohammed-fayaz-4448672b3/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
+
   <a href="mailto:mfshaik03@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
+
   <a href="https://github.com/fz-shaik">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
+
   <a href="https://fz-shaik.github.io/My_Portfolio/">
     <img src="https://img.shields.io/badge/Portfolio-Explore-36BCF7?style=for-the-badge&logo=google-chrome&logoColor=white"/>
   </a>
