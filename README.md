@@ -1,10 +1,9 @@
-<!-- ===================== HERO SECTION ===================== -->
-
+<!-- HERO SECTION -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Shaik%20Mohammed%20Fayaz&fontSize=38&fontColor=FFFFFF&fontAlignY=40&desc=Java%20Full%20Stack%20Developer&descAlignY=60&descSize=18"
+    src="https://capsule-render.vercel.app/api?type=waving&color=FFFFFF&height=220&section=header&text=Shaik%20Mohammed%20Fayaz&fontSize=38&fontColor=000000&fontAlignY=40&desc=Java%20Full%20Stack%20Developer&descAlignY=60&descSize=18"
     width="100%"
-    alt="Developer banner"
+    alt="White hero banner with black text"
   />
 </p>
 
@@ -18,31 +17,10 @@
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Passionate+Software+Engineer;Building+Scalable+Web+Applications;Turning+Ideas+Into+Real+Projects"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=000000&background=FFFFFF&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Passionate+Software+Engineer;Building+Scalable+Web+Applications;Turning+Ideas+Into+Real+Projects"
     alt="Typing animation"
   />
 </p>
-
-<p align="center">
-  <a href="https://fz-shaik.github.io/My_Portfolio/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-36BCF7?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="https://fz-shaik.github.io/Resume/mfshaik_resume.pdf">
-    <img src="https://img.shields.io/badge/Resume-View-00C853?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white" alt="Resume"/>
-  </a>
-  <a href="mailto:mfshaik03@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-</p>
-
----
 ---
 
 ## 👨‍💻 About Me
