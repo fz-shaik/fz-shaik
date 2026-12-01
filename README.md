@@ -1,6 +1,13 @@
 <!-- ===================== HERO SECTION ===================== -->
 
-<h1 align="center">Hi 👋, I'm Shaik Mohammed Fayaz</h1>
+<!-- White Wave Banner with Black Name -->
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=FFFFFF&height=220&section=header&text=Shaik%20Mohammed%20Fayaz&fontSize=38&fontColor=000000&fontAlignY=40&desc=Java%20Full%20Stack%20Developer&descAlignY=60&descSize=18&descColor=000000"
+    width="100%"
+    alt="White hero banner with black text"
+  />
+</p>
 
 <h3 align="center">
   Java Full Stack Developer | Computer Science Engineering Student
@@ -10,11 +17,11 @@
   <em>Building scalable web applications and turning ideas into real projects.</em>
 </p>
 
-<!-- Typing Animation: Black Text + White Background -->
+<!-- Continuous Typing Animation in Blue -->
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=000000&background=FFFFFF&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Passionate+Software+Engineer;Building+Scalable+Web+Applications;Turning+Ideas+Into+Real+Projects"
-    alt="Typing SVG"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Passionate+Software+Engineer;Building+Scalable+Web+Applications;Turning+Ideas+Into+Real+Projects"
+    alt="Blue typing animation"
   />
 </p>
 
