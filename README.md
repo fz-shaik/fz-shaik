@@ -84,7 +84,7 @@ I enjoy building projects, making regular Git commits, and bringing my work to l
 ---
 <!-- ===================== TECH STACK ===================== -->
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### 💻 Programming Languages
 
@@ -141,7 +141,7 @@ I enjoy building projects, making regular Git commits, and bringing my work to l
 
 <!-- ===================== PROJECTS ===================== -->
 
-## 🚀 Featured Projects
+ 🚀 Featured Projects
 
 ### 🚗 Vahaan Bazaar – Online Vehicle Marketplace
 
