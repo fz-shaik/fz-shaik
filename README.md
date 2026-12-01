@@ -16,7 +16,6 @@
   <em>Building scalable web applications and turning ideas into real projects.</em>
 </p>
 
-<!-- Continuous Typing Animation in Blue -->
 <p align="center">
   <img
     src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Passionate+Software+Engineer;Building+Scalable+Web+Applications;Turning+Ideas+Into+Real+Projects"
@@ -24,31 +23,18 @@
   />
 </p>
 
-<!-- Portfolio, Resume and Email -->
 <p align="center">
   <a href="https://fz-shaik.github.io/My_Portfolio/">
-    <img
-      src="https://img.shields.io/badge/Portfolio-Visit-36BCF7?style=for-the-badge&logo=google-chrome&logoColor=white"
-      alt="Portfolio"
-    />
+    <img src="https://img.shields.io/badge/Portfolio-Visit-36BCF7?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
   </a>
-
   <a href="https://fz-shaik.github.io/Resume/mfshaik_resume.pdf">
-    <img
-      src="https://img.shields.io/badge/Resume-View-00C853?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white"
-      alt="Resume"
-    />
+    <img src="https://img.shields.io/badge/Resume-View-00C853?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white" alt="Resume"/>
   </a>
-
   <a href="mailto:mfshaik03@gmail.com">
-    <img
-      src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"
-      alt="Email"
-    />
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
 
-<!-- Technology Badges -->
 <p align="center">
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/>
@@ -60,82 +46,34 @@
 
 <!-- ===================== ABOUT ME & CAREER GOALS ===================== -->
 
-<h2>👨‍💻 About Me & Career Goals</h2>
+## 👨‍💻 About Me & Career Goals
 
-<table>
-  <tr>
-    <td width="60%" valign="top">
+<img align="right" width="280" src="https://skillicons.dev/icons?i=java,spring,react,mysql,html,css,js,git,github,docker" alt="Computer Science technology skills"/>
 
-      <p>
-        I'm a driven Computer Science Engineering student pursuing a B.Tech at
-        <strong>Narasaraopeta Engineering College</strong>, with strong foundations
-        in Data Structures & Algorithms and Object-Oriented Programming.
-      </p>
+I'm a driven Computer Science Engineering student pursuing a B.Tech at **Narasaraopeta Engineering College**, with strong foundations in Data Structures & Algorithms and Object-Oriented Programming.
 
-      <ul>
-        <li>💻 Proficient in Java, Spring Boot, React.js, MySQL and REST APIs.</li>
-        <li>🚀 Interested in Full Stack Web Development and Backend Development.</li>
-        <li>🧠 Passionate about solving technical challenges and building scalable software.</li>
-        <li>🌱 Constantly learning new technologies and improving my development skills.</li>
-      </ul>
+- 💻 Proficient in Java, Spring Boot, React.js, MySQL and REST APIs.
+- 🚀 Interested in Full Stack Web Development and Backend Development.
+- 🧠 Passionate about solving technical challenges and building scalable software.
+- 🌱 Constantly learning new technologies and improving my development skills.
 
-      <h3>🎯 Career Goals</h3>
+### 🎯 Career Goals
 
-      <ul>
-        <li>Become a skilled Java Full Stack Software Engineer.</li>
-        <li>Develop scalable and efficient backend applications.</li>
-        <li>Strengthen my knowledge of Java, DSA and system design.</li>
-        <li>Build real-world projects and contribute to innovative solutions.</li>
-        <li>Continuously learn and grow through collaboration and experience.</li>
-      </ul>
+- Become a skilled Java Full Stack Software Engineer.
+- Develop scalable and efficient backend applications.
+- Strengthen my knowledge of Java, DSA and system design.
+- Build real-world projects and contribute to innovative solutions.
+- Continuously learn and grow through collaboration and experience.
 
-      <h3>📚 Currently Learning</h3>
+### 📚 Currently Learning
 
-      <p>
-        Advanced Java · Data Structures & Algorithms · Spring Boot · JPA ·
-        Docker · Kubernetes
-      </p>
+Advanced Java · Data Structures & Algorithms · Spring Boot · JPA · Docker · Kubernetes
 
-      <p>
-        📍 Narasaraopet, India
-      </p>
+📍 Narasaraopet, India
 
-      <h3>⚡ Fun Fact</h3>
+### ⚡ Fun Fact
 
-      <p>
-        I enjoy building projects, making regular Git commits, and bringing
-        my work to life by hosting it on GitHub Pages.
-      </p>
-
-    </td>
-
-    <td width="40%" align="center" valign="middle">
-
-      <img
-        src="https://skillicons.dev/icons?i=java,spring,react,mysql"
-        width="280"
-        alt="Java, Spring Boot, React and MySQL"
-      />
-
-      <br/><br/>
-
-      <img
-        src="https://skillicons.dev/icons?i=html,css,js,git,github,docker"
-        width="280"
-        alt="HTML, CSS, JavaScript, Git, GitHub and Docker"
-      />
-
-      <br/><br/>
-
-      <img
-        src="https://skillicons.dev/icons?i=idea,vscode"
-        width="140"
-        alt="IntelliJ IDEA and VS Code"
-      />
-
-    </td>
-  </tr>
-</table>
+I enjoy building projects, making regular Git commits, and bringing my work to life by hosting it on GitHub Pages.
 
 ---
 
@@ -336,15 +274,12 @@ HTML5 • CSS3 • JavaScript • TypeScript • React.js • Tailwind CSS • G
   <a href="https://www.linkedin.com/in/shaik-mohammed-fayaz-4448672b3/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
-
   <a href="mailto:mfshaik03@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-
   <a href="https://github.com/fz-shaik">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-
   <a href="https://fz-shaik.github.io/My_Portfolio/">
     <img src="https://img.shields.io/badge/Portfolio-Explore-36BCF7?style=for-the-badge&logo=google-chrome&logoColor=white"/>
   </a>
