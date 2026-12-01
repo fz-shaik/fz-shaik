@@ -1,11 +1,7 @@
 <!-- ===================== HERO SECTION ===================== -->
 
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=FAF9F6&height=220&section=header&text=Shaik%20Mohammed%20Fayaz&fontSize=38&fontColor=000000&fontAlignY=40&desc=Java%20Full%20Stack%20Developer&descAlignY=60&descSize=18"
-    width="100%"
-    alt="Hero banner"
-  />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=FAF9F6&height=220&section=header&text=Shaik%20Mohammed%20Fayaz&fontSize=38&fontColor=000000&fontAlignY=40&desc=Java%20Full%20Stack%20Developer&descAlignY=60&descSize=18" width="100%" alt="Hero banner"/>
 </p>
 
 <h3 align="center">
@@ -16,74 +12,36 @@
   <em>Building scalable web applications and turning ideas into real projects.</em>
 </p>
 
-<!-- Responsive Typing Animation -->
+<!-- Typing Animation - Cyan for Light and Dark Themes -->
 
 <p align="center">
-  <picture>
-    <!-- Dark Theme: Pure White -->
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Passionate+Software+Engineer;Building+Scalable+Web+Applications;Turning+Ideas+Into+Real+Projects"
-    />
-
-    <!-- Light Theme: Blue -->
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=0077CC&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Passionate+Software+Engineer;Building+Scalable+Web+Applications;Turning+Ideas+Into+Real+Projects"
-    />
-
-    <!-- Default Animation -->
-    <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Passionate+Software+Engineer;Building+Scalable+Web+Applications;Turning+Ideas+Into+Real+Projects"
-      alt="Responsive typing animation"
-    />
-  </picture>
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Passionate+Software+Engineer;Building+Scalable+Web+Applications;Turning+Ideas+Into+Real+Projects"
+    alt="Typing animation"
+  />
 </p>
 
 <!-- Portfolio, Resume and Email -->
 
 <p align="center">
   <a href="https://fz-shaik.github.io/My_Portfolio/">
-    <img
-      src="https://img.shields.io/badge/Portfolio-Visit-36BCF7?style=for-the-badge&logo=google-chrome&logoColor=white"
-      alt="Portfolio"
-    />
+    <img src="https://img.shields.io/badge/Portfolio-Visit-36BCF7?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/>
   </a>
-
   <a href="https://fz-shaik.github.io/Resume/mfshaik_resume.pdf">
-    <img
-      src="https://img.shields.io/badge/Resume-View-00C853?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white"
-      alt="Resume"
-    />
+    <img src="https://img.shields.io/badge/Resume-View-00C853?style=for-the-badge&logo=adobe-acrobat-reader&logoColor=white" alt="Resume"/>
   </a>
-
   <a href="mailto:mfshaik03@gmail.com">
-    <img
-      src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"
-      alt="Email"
-    />
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
 
 <!-- Technology Badges -->
 
 <p align="center">
-  <img
-    src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"
-    alt="Java"
-  />
-  <img
-    src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white"
-    alt="Spring Boot"
-  />
-  <img
-    src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"
-    alt="React"
-  />
-  <img
-    src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"
-    alt="MySQL"
-  />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
 </p>
 
 ---
