@@ -69,28 +69,70 @@
   />
 </p>
 
+---<!-- ===================== ABOUT ME & CAREER GOALS ===================== -->
+
+<h2 align="left">👨‍💻 About Me</h2>
+
+<table>
+  <tr>
+    <!-- LEFT SIDE: ABOUT ME + CAREER GOALS -->
+    <td width="60%" valign="top">
+
+      <p>
+        I'm a Computer Science Engineering student and Java Full Stack Developer
+        passionate about building scalable web applications and turning ideas
+        into real-world projects.
+      </p>
+
+      <h3>🎯 Career Goals</h3>
+
+      <ul>
+        <li>Become a skilled Java Full Stack Software Engineer.</li>
+        <li>Develop scalable and efficient backend applications.</li>
+        <li>Strengthen my knowledge of Java, DSA and system design.</li>
+        <li>Build real-world projects and contribute to innovative solutions.</li>
+        <li>Continuously learn and grow through collaboration and experience.</li>
+      </ul>
+
+      <h3>🌱 Currently Learning</h3>
+
+      <p>
+        Advanced Java · Data Structures & Algorithms · Spring Boot · JPA ·
+        Docker · Kubernetes
+      </p>
+
+    </td>
+
+    <!-- RIGHT SIDE: COMPUTER SCIENCE SKILL ICONS -->
+    <td width="40%" align="center" valign="middle">
+
+      <img
+        src="https://skillicons.dev/icons?i=java,spring,react,mysql"
+        width="280"
+        alt="Java, Spring Boot, React and MySQL"
+      />
+
+      <br><br>
+
+      <img
+        src="https://skillicons.dev/icons?i=html,css,js,git,github,docker"
+        width="280"
+        alt="HTML, CSS, JavaScript, Git, GitHub and Docker"
+      />
+
+      <br><br>
+
+      <img
+        src="https://skillicons.dev/icons?i=idea,vscode"
+        width="140"
+        alt="IntelliJ IDEA and VS Code"
+      />
+
+    </td>
+  </tr>
+</table>
+
 ---
-## 👨‍💻 About Me
-
-I'm a driven Computer Science Engineering student pursuing a B.Tech at **Narasaraopeta Engineering College**, with strong foundations in Data Structures & Algorithms and Object-Oriented Programming.
-
-- 💻 Proficient in Java, Spring Boot, React.js, MySQL, and REST APIs.
-- 🚀 Interested in Full Stack Web Development and Backend Development.
-- 🧠 Passionate about solving technical challenges and building scalable software solutions.
-- 🌱 Constantly learning new technologies and improving my development skills.
-- 🎯 Aspiring to become a Software Engineer / Java Full Stack Developer.
-
-📍 Narasaraopet, India
-
-### 🎯 Career Goals
-
-Looking for opportunities in:
-
-- Java Full Stack Development
-- Software Engineering
-- Software Development Engineer (SDE)
-- Backend Development
-- Other software development roles matching my skills
 
 ### ⚡ Fun Fact
 
