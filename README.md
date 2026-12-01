@@ -1,11 +1,11 @@
 <!-- ===================== HERO SECTION ===================== -->
 
-<!-- Pure White Wave Banner with Black Name -->
+<!-- Hero Banner: #FAF9F6 Background + Black Name -->
 <p align="center">
   <img
     src="https://capsule-render.vercel.app/api?type=waving&color=FAF9F6&height=220&section=header&text=Shaik%20Mohammed%20Fayaz&fontSize=38&fontColor=000000&fontAlignY=40&desc=Java%20Full%20Stack%20Developer&descAlignY=60&descSize=18&descColor=000000"
     width="100%"
-    alt="Pure white hero banner with black text"
+    alt="Hero banner with warm white background and black text"
   />
 </p>
 
@@ -17,7 +17,7 @@
   <em>Building scalable web applications and turning ideas into real projects.</em>
 </p>
 
-<!-- Continuous Blue Typing Animation -->
+<!-- Continuous Typing Animation: Blue -->
 <p align="center">
   <img
     src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Passionate+Software+Engineer;Building+Scalable+Web+Applications;Turning+Ideas+Into+Real+Projects"
