@@ -48,7 +48,12 @@
 
 ## 👨‍💻 About Me & Career Goals
 
-<img align="right" width="280" src="https://skillicons.dev/icons?i=java,spring,react,mysql,html,css,js,git,github,docker" alt="Computer Science technology skills"/>
+<img
+  align="right"
+  width="300"
+  src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"
+  alt="Animated developer coding on a laptop"
+/>
 
 I'm a driven Computer Science Engineering student pursuing a B.Tech at **Narasaraopeta Engineering College**, with strong foundations in Data Structures & Algorithms and Object-Oriented Programming.
 
@@ -65,6 +70,17 @@ I'm a driven Computer Science Engineering student pursuing a B.Tech at **Narasar
 - Build real-world projects and contribute to innovative solutions.
 - Continuously learn and grow through collaboration and experience.
 
+### 📚 Currently Learning
+
+Advanced Java · Data Structures & Algorithms · Spring Boot · JPA · Docker · Kubernetes
+
+📍 Narasaraopet, India
+
+### ⚡ Fun Fact
+
+I enjoy building projects, making regular Git commits, and bringing my work to life by hosting it on GitHub Pages.
+
+---
 ### 📚 Currently Learning
 
 Advanced Java · Data Structures & Algorithms · Spring Boot · JPA · Docker · Kubernetes
